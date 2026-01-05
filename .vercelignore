@@ -1,0 +1,19 @@
+# Environment files
+.env.local
+.env*.local
+
+# Development files
+node_modules
+.next
+
+# Documentation
+*.md
+!README.md
+
+# Scripts
+scripts/
+
+# Excel files
+*.xlsx
+*.xls
+
